@@ -22,7 +22,6 @@ import java.util.List;
 @RequestMapping("/api/tasks")
 @RequiredArgsConstructor
 @Slf4j
-@CrossOrigin(origins = "*") // Configure CORS for frontend access
 public class TaskController {
 
     private final TaskService taskService;
