@@ -61,17 +61,12 @@
             <optional>true</optional>
         </dependency>
 
-        <!-- Validation API -->
+                <!-- Validation API -->
         <dependency>
             <groupId>jakarta.validation</groupId>
             <artifactId>jakarta.validation-api</artifactId>
         </dependency>
 
-        <!-- CORS Support for Frontend -->
-        <dependency>
-            <groupId>org.springframework.boot</groupId>
-            <artifactId>spring-boot-starter-cors</artifactId>
-        </dependency>
     </dependencies>
 
     <build>
