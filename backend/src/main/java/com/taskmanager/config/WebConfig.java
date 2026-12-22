@@ -1,3 +1,4 @@
+
 package com.taskmanager.config;
 
 import org.springframework.context.annotation.Configuration;
@@ -16,7 +17,6 @@ public class WebConfig implements WebMvcConfigurer {
                 .allowedOrigins("*")
                 .allowedMethods("GET", "POST", "PUT", "DELETE", "PATCH", "OPTIONS")
                 .allowedHeaders("*")
-                .allowCredentials(true)
                 .maxAge(3600);
     }
 }
